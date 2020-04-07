@@ -1,0 +1,1 @@
+The **Start Finance Application** was created for the **ITWORKS Company**. The original application is was taken from an existing open source application, this git was created for the addition of multiple new features for the application. We are working to add **Personal Information**, **Appointment information** and **Shopping List** pages to the application.
